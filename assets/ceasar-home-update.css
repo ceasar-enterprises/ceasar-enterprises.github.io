@@ -1,0 +1,14 @@
+/* Focused homepage additions; existing type and visual language remain unchanged. */
+.services{padding:20px 0 130px}
+.service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-left:1px solid var(--line)}
+.service-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0;min-height:270px;padding:29px 27px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.service-card h3{font-size:25px;line-height:1.1;letter-spacing:-.04em;margin:16px 0 0}
+.service-card p{font-size:14px;line-height:1.55;color:var(--soft);margin:0 0 12px}
+.service-card .outline-link{margin-top:auto}
+.tims-card{background:#0b1721;color:#fff;padding:clamp(26px,4vw,48px);border:1px solid #b69b75;margin-bottom:38px}
+.tims-card h3{font-size:clamp(36px,5vw,60px);letter-spacing:-.05em;line-height:1;margin:24px 0 14px}
+.tims-card p{color:#d0d9df;max-width:700px;line-height:1.65;font-size:15px}
+.tims-card .project-link{color:#e8c994}
+.other-projects-title{font-size:clamp(24px,3vw,34px);letter-spacing:-.04em;margin:0 0 22px}
+@media(max-width:1000px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.services{padding-bottom:85px}.service-grid{grid-template-columns:1fr}.service-card{min-height:0;padding:24px 22px}.service-card h3{margin-top:8px}.service-card .outline-link{min-height:44px}}
