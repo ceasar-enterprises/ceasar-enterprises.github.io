@@ -70,3 +70,6 @@ a:hover{transition:color .2s ease}
  .portfolio-card-main{padding:25px 22px}
 }
 @media(prefers-reduced-motion:reduce){.button:hover{transform:none}}
+
+/* Approved CE master monogram */
+.brand-mark{overflow:hidden}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;padding:2px}.identity-symbol{display:block;width:190px;height:auto;max-width:72%;margin:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.12))}@media(max-width:700px){.identity-symbol{width:116px;max-width:80%}}
