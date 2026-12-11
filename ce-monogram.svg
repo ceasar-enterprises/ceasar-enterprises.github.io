@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 130" role="img" aria-labelledby="title"><title id="title">Ceasar Enterprise CE monogram</title><path d="M80 9 143 45v46l-63 30-63-30V45Z" fill="none" stroke="#B58A55" stroke-width="2.5"/><path d="M95 35C84 27 69 28 58 36 47 44 43 58 47 72c4 15 17 24 32 24 7 0 13-2 19-6" fill="none" stroke="#F3F0E9" stroke-width="8" stroke-linecap="square"/><path d="M82 48h29v9H92v13h16v9H92v12h20v9H82Z" fill="#B58A55"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Ceasar Enterprise — CE monogram</title>
+  <desc id="desc">Interlocking gold and ivory serif letters C and E within a geometric hexagonal frame.</desc>
+  <path d="M120 12 218 68v104l-98 56-98-56V68Z" fill="none" stroke="#B58A55" stroke-width="5" stroke-linejoin="miter"/>
+  <text x="39" y="157" fill="#B58A55" font-family="Georgia, 'Times New Roman', serif" font-size="143" font-weight="400">C</text>
+  <text x="101" y="157" fill="#F3F0E9" font-family="Georgia, 'Times New Roman', serif" font-size="123" font-weight="400">E</text>
+</svg>
